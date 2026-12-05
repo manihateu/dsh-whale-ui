@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "dsh-apple-whale-ui",
   "version": "1.0.0",
   "description": "Apple-style welcome UI for DeepSeek Harness desktop: keeps the whale animation and adds polished glass/blur/motion transitions with configurable greeting text.",
