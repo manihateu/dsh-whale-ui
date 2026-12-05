@@ -1,0 +1,4 @@
+﻿# dsh-apple-whale-ui bundle patch
+- insert:
+    - id: apple-whale-ui
+      name: dsh-apple-whale-ui
